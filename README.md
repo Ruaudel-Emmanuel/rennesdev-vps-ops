@@ -25,4 +25,22 @@ Scripts, unités systemd et workflows d'exploitation d'un VPS : surveillance, al
 
 ## Usage
 
-Les scripts sont exécutés sur le VPS via les timers systemd de `systemd/` (ou en direct pour `vps-tg.sh "message"`). Aucun secret n'est présent dans ce repo : les tokens vivent dans des fichiers root-only sur le VPS (`/etc/vps-watchdog-telegram.env`, `/etc/vps-github.env`).
+Les scripts sont exécutés sur le VPS via les timers systemd de `systemd/` (ou en direct pour `vps-tg.sh "message"`).
+
+### Configuration Telegram (et autres secrets)
+
+Aucun secret dans ce repo — tout est en fichiers **root-only** sur le VPS :
+
+```bash
+# /etc/vps-watchdog-telegram.env  (chmod 600, root)
+TG_BOT_TOKEN="000000000:AA..."
+TG_CHAT_ID="000000000"
+
+# /etc/vps-github.env  (chmod 600, root) — lu par scripts/git-cred-helper.sh
+GITHUB_PAT="ghp_..."
+```
+
+Permissions des scripts déployés : `chmod 750` pour les `.sh` exécutables, `640` pour les `.py`.
+
+Voir aussi : [`docs/architecture.md`](docs/architecture.md) (schéma) et
+[`docs/deploiement.md`](docs/deploiement.md) (guide de déploiement pas à pas).
