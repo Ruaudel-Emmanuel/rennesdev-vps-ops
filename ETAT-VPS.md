@@ -1,5 +1,5 @@
 # 📋 État du VPS rennesdev.fr — État courant
-> Rotation automatique — les sessions archivées sont dans `ETAT-VPS-ARCHIVE.md`.
+> Rotation effectuée le 2026-12-10 20:11 UTC — l'état précédent est archivé dans `ETAT-VPS-archive-2026-12-10.md` et `ETAT-VPS-ARCHIVE.md`.
 
 ## 📌 Résumé condensé de l'historique
 
@@ -11,21 +11,58 @@
 - DNS : Cloudflare, Caddy 80/443 (ACME Let's Encrypt auto)
 - Sécurité : UFW 22/80/443, fail2ban (sshd + recidive), SSH clé uniquement
 
-**Services conteneurisés** (réseau Docker `apps`) : n8n v2.48.2, PG 17 (n8n_db), Browserless, FileBrowser, Twenty (server+db+redis), Uptime-Kuma, Grafana, Prometheus, vps-api-gateway. **Ollama supprimé le 25/10/2026** — IA via API Mistral Cloud.
+**Services conteneurisés** (réseau Docker `apps`, 11 conteneurs) : n8n v3.6.2 (n8n_workflow + n8n_db PG 17), Twenty CRM (server+db+redis), Browserless, FileBrowser, Uptime‑Kuma, Prometheus, Grafana, vps-api-gateway.
 
-**Backups** — Kopia **désactivé volontairement depuis le 01/11** ; seul `vps-backup-sunday-reminder.timer` (dim 10h00) actif. Aucune sauvegarde auto active.
+**Sites statiques** : rennesdev.fr + www, photo.rennesdev.fr, livres.rennesdev.fr, radio.rennesdev.fr, n8n/fichiers/api — HTTPS 200 via Caddy. Watchdog surveille les 4 sites principaux.
 
-**Timers** (Europe/Paris) : vps-watchdog ⏱ 15 min, metrics 📊 lun 08:00, github-weekly 📈 ven 19:00, daily-journal 📝 23:00, etat-size 🕐 horaire, etat-rotate 🔄 dim 18:00, backup-sunday-reminder 🔔 dim 10:00, secret-scan 🔍 mar 03:00, link-checker 🔗 sam 05:00, github-cleanup 🧹 dim 04:00, actions-audit 📌 1er du mois 06:00.
+**livres.rennesdev.fr** : studio privé pipeline romans — `livres.service` (127.0.0.1:8096), v3 front déployée le 10/12, repo privé `livres-rennesdev`.
 
-**Fichiers suivis** : `ETAT-VPS-ARCHIVE.md` (historique), `ORDRES.md` (ordres Telegram), `~/projects/rennesdev-vps-ops/` (doc ops + workflows + scripts).
+**api.rennes.fr** : sous-domaine mort (NXDOMAIN). `api.rennesdev.fr` actif.
 
-**Canaux** : bot @Vosmanubot (TG_CHAT_ID=8634051625).
+**Ollama supprimé le 25/10/2026** — LLM via Mistral Cloud.
 
-## ⚙️ État Actuel
-> (section à renseigner — libre)
+**Backups** — Kopia arrêté volontairement (décision utilisateur 10/12 : préfère les sauvegardes manuelles). `backup.sh` local présent ; backup manuel 10/12 12:11 UTC dans `~/backups/` (3,8 Go).
 
-## 🐳 Services Docker
-> (section à renseigner — synthèse des conteneurs, versions, ports exposés)
+**Timers** (Europe/Paris) : vps-watchdog ⏱ 15 min, daily-journal 23h, auto-update, etat-size/rotate, metrics lun 08h, github-weekly ven 19h, github-cleanup dim 04h, link-checker sam 05h, secret-scan mar 03h, backup-sunday-reminder dim 12h, vps-sync-check dim 13/12 06:30, **veille-ia lun 08h00** (veille hebdomadaire IA & Open Source → Telegram + MEMOIRE-AGENT.md).
+
+**Fichiers suivis** : `ETAT-VPS-ARCHIVE.md` (historique), `ETAT-VPS-archive-*.md` (snapshots), `ORDRES.md`, `MEMOIRE-AGENT.md` (mémoire de session incl. scan VPS 10/12 17:50), `~/projects/rennesdev-vps-ops/`.
+
+**Canaux** : bot @Vosmanubot (TG_CHAT_ID=8634051625), script `~/scripts/vps-tg.sh`.
+
+## 🧠 Session du 2026-12-11 — Mise à jour n8n + Veille IA
+
+### 🔄 n8n mis à jour 2.48.2 → 3.6.2 (stable)
+- Backup PG effectué : `~/backups/n8n/n8n_backup_20261211_111428.sql`
+- Image épinglée `n8nio/n8n:3.6.2` dans `~/projects/vps-reinstall/stacks/n8n/docker-compose.yml`
+- ⚠️ Incident clés de déploiement : `signing.hmac`, `signing.jwt`, `signing.binary_data`, `oauth-server.signing-key`, `jwe.private-key` supprimées (trigger désactivé temporairement) car illisibles avec la clé de chiffrement v3 → recréées automatiquement au boot
+- ✅ n8n 3.6.2 UP, `https://n8n.rennesdev.fr` → HTTP 200, healthz `{"status":"ok"}`
+- 🆕 Nouveautés v3 : MCP natif, Agent Node amélioré (tools, mémoire, streaming), Chat Trigger + sessions, observabilité des agents
+
+### 🧠 Système de veille IA hebdomadaire créé
+- **Repo** : `Ruaudel-Emmanuel/veille-ia` (privé) — `~/projects/veille-ia/`
+- **Script** : `veille.py` — collecte GitHub Search (6 catégories : agents IA, agentic AI, MCP, LLM open source, RAG/mémoire, Ollama/local) + releases étoilés + synthèse **Mistral** (`mistral-small-latest`) + stockage `MEMOIRE-AGENT.md` + envoi Telegram (`vps-tg.sh`)
+- **Timer systemd** : `veille-ia.timer` — **lundi 08h00 Europe/Paris** (prochain : lun 14/12 08h00)
+- ✅ Test manuel réussi : 65 repos analysés, 10 releases, synthèse Mistral OK, rapport dans `MEMOIRE-AGENT.md`, résumé Telegram envoyé
+- 📄 Sorties : `MEMOIRE-AGENT.md` (section « 🧠 Veille IA & Open Source — semaine du … »), `veille-last.txt`, `veille-run.log`
+
+## ⚙️ État Actuel — 2026-12-11 12:45 UTC
+✅ **TOUT EST VERT** — RAM 35 %, disque 56 % (41/72 Go), load 0.19–0.26 (4 vCPU), uptime 20 jours 5 h.
+
+- **Docker** : 11 conteneurs tous Up (n8n_workflow **v3.6.2**, n8n_db, vps-api-gateway, prometheus, grafana, uptime-kuma, browserless, filebrowser, twenty_server/db/redis).
+- **Services systemd** : caddy, nginx, docker, fail2ban, ssh, tailscaled, livres.service, radio.service, site-api.service, vps-tgbot, telegram-orders — tous actifs.
+- **Sites HTTPS** : rennesdev.fr / www / photo / n8n / fichiers / radio / livres / api → 200.
+- 🔄 **Reboot effectué le 10/12 ~20:15 UTC** (kernel 7.0.0-44 → 7.0.0-48) sur ordre utilisateur. ⚠️ 16 paquets `apt` en attente (gérés par unattended-upgrades).
+- 🔄 **n8n 2.48.2 → 3.6.2** le 11/12 (voir section session ci-dessus). Backup PG : `~/backups/n8n/`.
+
+## 🐙 GitHub — session du 10/12 20:11
+- **Scan VPS mémorisé** dans `MEMOIRE-AGENT.md` (ordre Telegram 17:48 ✅).
+- **2 nouveaux repos publics créés** : `vps-state` (snapshots état VPS + tests) et `photo-galerie-statique` (site galerie anonymisé + tests, 9 tests OK). Aucun secret poussé.
+- **6 repos archivés** : test, Besoin-visio, surveillance-tarifaire, agent-rennesdev, MCP_N8N, manuel-fantasy-novel.
+- **31 repos supprimés** (fourre-tout, sauvegarde PC fixe confirmée) dont **`Mots-de-passe`** (risque secret éliminé).
+- **Bilan compte : 81 → 50 repos (26 actifs / 24 archivés).**
+- **6 pins profil** : Ruaudel-Emmanuel + rennesdev, GitHub-Auditor, rennesdev-vps-ops, API_VPS, livres-rennesdev — descriptions améliorées + homepages (API pin via UI, PAT sans scope Profile).
+- **Rapports Telegram envoyés** : scan VPS, idées monétisables (devis auto, relances CRM, veille tarifaire, mini-sites, dashboard, backup-as-a-service, OCR factures, agent Telegram), hébergement boutiques e-commerce locales (WooCommerce self-hosté vs Shopify).
 
 ## 🔴 Logs & Erreurs
-> (section à renseigner — incidents, anomalies en cours)
+- ✅ Kopia arrêté par choix utilisateur (sauvegardes manuelles via `backup.sh` + `~/backups/`) — plus une alerte.
+- ✅ Reboot 10/12 20:15 UTC effectué (kernel 48 actif après redémarrage).
