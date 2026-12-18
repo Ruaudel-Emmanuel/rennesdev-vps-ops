@@ -1,0 +1,8 @@
+[Unit]
+Description=Rafraîchissement des sources externes de ui-lab (ui-sync-sources.py)
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=ubuntu
+ExecStart=/usr/bin/python3 /home/ubuntu/ui-lab/ui-sync-sources.py

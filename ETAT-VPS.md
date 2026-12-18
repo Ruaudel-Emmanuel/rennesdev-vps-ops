@@ -45,14 +45,31 @@
 - ✅ Test manuel réussi : 65 repos analysés, 10 releases, synthèse Mistral OK, rapport dans `MEMOIRE-AGENT.md`, résumé Telegram envoyé
 - 📄 Sorties : `MEMOIRE-AGENT.md` (section « 🧠 Veille IA & Open Source — semaine du … »), `veille-last.txt`, `veille-run.log`
 
-## ⚙️ État Actuel — 2026-12-11 12:45 UTC
-✅ **TOUT EST VERT** — RAM 35 %, disque 56 % (41/72 Go), load 0.19–0.26 (4 vCPU), uptime 20 jours 5 h.
+## 🛠️ Session du 2026-12-12 (19:19 → 19:45 UTC) — ordres Telegram + contrôle de santé
 
-- **Docker** : 11 conteneurs tous Up (n8n_workflow **v3.6.2**, n8n_db, vps-api-gateway, prometheus, grafana, uptime-kuma, browserless, filebrowser, twenty_server/db/redis).
-- **Services systemd** : caddy, nginx, docker, fail2ban, ssh, tailscaled, livres.service, radio.service, site-api.service, vps-tgbot, telegram-orders — tous actifs.
-- **Sites HTTPS** : rennesdev.fr / www / photo / n8n / fichiers / radio / livres / api → 200.
-- 🔄 **Reboot effectué le 10/12 ~20:15 UTC** (kernel 7.0.0-44 → 7.0.0-48) sur ordre utilisateur. ⚠️ 16 paquets `apt` en attente (gérés par unattended-upgrades).
-- 🔄 **n8n 2.48.2 → 3.6.2** le 11/12 (voir section session ci-dessus). Backup PG : `~/backups/n8n/`.
+### 📥 Ordres Telegram traités (3)
+1. **Clé n8n consultée** : `N8N_ENCRYPTION_KEY` absente de l'env du conteneur ; clé active dans `/home/node/.n8n/config` = `TUt2pGsIk16PJ2uhbqQ/KWA2nLivFccE`.
+2. **`N8N_ENCRYPTION_KEY` épinglée** : `~/.env` corrigé (ancienne valeur erronée remplacée par la clé du volume) + conteneur `n8n_workflow` recréé avec la var d'env. ⚠️ Incident « Mismatching encryption keys » au boot (le config du volume avait été réécrit avec l'ancienne clé) → config restauré sur `TUt2pGsIk16PJ2uhbqQ/KWA2nLivFccE`, redémarrage OK. ✅ printenv = config = clé, healthz 200 (local + HTTPS).
+3. **Telegram getMe** : `ok:true` — bot **@Vosmanubot** (id 8982620155, « Bot-Putty »).
+
+### 🔄 n8n repassé en 3.6.2 (12/12 19:44 UTC)
+- Backup PG avant MAJ : `~/backups/n8n/n8n_db_avant_MAJ_20261212.sql.gz` (1,1 Mo)
+- `~/docker-compose.yml` : image `n8nio/n8n:2.48.2` → **`n8nio/n8n:3.6.2`**, conteneur recréé avec `N8N_ENCRYPTION_KEY` épinglée
+- ✅ n8n **3.6.2** Up, 0 erreur « mismatching encryption keys », healthz `{"status":"ok"}` (127.0.0.1:5678) + HTTPS 200, 8/11 workflows actifs (conforme)
+- ⚠️ warnings non bloquants au boot : 2 DEK legacy « unrecognized format » (re-wrap impossible), 1 trusted source illisible — résidus de l'ancienne clé, sans impact sur les credentials actifs
+
+### 🩺 Contrôle de santé (vps-sante.sh, 12/12 19:42 UTC)
+✅ 11 conteneurs tous Up — **n8n_workflow v3.6.2** (recréé 12/12 19:44), n8n_db, vps-api-gateway, prometheus, grafana, uptime-kuma, twenty ×3, browserless, filebrowser.
+✅ RAM 38 % (2,9/7,6 Go), disque 68 % (49/72 Go), load 0,57, uptime 1 j 23 h (reboot 10/12).
+✅ HTTPS : rennesdev.fr / www / photo / n8n / fichiers / radio / livres → **200** ; api.rennesdev.fr/ → 404 (normal, `/health` → 200).
+✅ fail2ban : 1 ban actif (sshd). Services caddy, fail2ban, ufw, vps-tgbot actifs. Watchdog 15 min OK.
+⚠️ `vps-backup.timer` + `vps-backup-reminder.timer` **unités supprimées** (Kopia arrêté volontairement 10/12) → le script vps-sante.sh les signale ❌ à tort (liste obsolète).
+⚠️ 17 paquets `apt` en attente (unattended-upgrades). `veille-ia.timer` : lun 14/12 08h00 Paris.
+
+## ⚙️ État Actuel — 2026-12-12 19:50 UTC
+✅ **TOUT EST VERT** (hors alertes volontaires ci-dessus) — 11 conteneurs Docker tous Up, **n8n v3.6.2** avec clé de chiffrement épinglée en env, 8 sites HTTPS 200, watchdog actif.
+- 🔄 Reboot du 10/12 ~20:15 UTC (kernel 7.0.0-48 actif). Uptime 1 j 23 h.
+- 🔄 n8n **3.6.2** actif depuis le 12/12 19:44 (backup PG : `~/backups/n8n/n8n_db_avant_MAJ_20261212.sql.gz`).
 
 ## 🐙 GitHub — session du 10/12 20:11
 - **Scan VPS mémorisé** dans `MEMOIRE-AGENT.md` (ordre Telegram 17:48 ✅).
@@ -63,6 +80,19 @@
 - **6 pins profil** : Ruaudel-Emmanuel + rennesdev, GitHub-Auditor, rennesdev-vps-ops, API_VPS, livres-rennesdev — descriptions améliorées + homepages (API pin via UI, PAT sans scope Profile).
 - **Rapports Telegram envoyés** : scan VPS, idées monétisables (devis auto, relances CRM, veille tarifaire, mini-sites, dashboard, backup-as-a-service, OCR factures, agent Telegram), hébergement boutiques e-commerce locales (WooCommerce self-hosté vs Shopify).
 
+## 🛠️ Session du 2026-12-11 après-midi (16:14 → 17:18 UTC) — bilans VPS + outils pi-harness
+
+### 📋 Bilans générés
+- `BILAN-VPS-20261211.md` (sections ACCES-PG / WORKFLOWS / CONTENEURS / TIMERS / SCRIPTS-SERVICES / ANALYSE) : 11 workflows n8n (8 actifs, 6 exéc./90 j), 11 conteneurs tous Up, 31 timers actifs, telegram-orders.service running (PID 1455), nightly-orders.timer sam. 00:01, vps-sync-check.timer dim. 05:30. Résultat aussi dans `MEMOIRE-AGENT.md`.
+
+### 🔧 Outils query_db + n8n_api déployés dans pi-harness (CDC 16:43)
+- Fichiers posés dans `/home/ubuntu/pi-harness/` : `harness/query_db.py` (SQL read-only) + `harness/n8n_api.py` (API n8n GET-only), `config.py`/`tools.py` patchés, `tests/` (23 tests).
+- ✅ `py_compile` OK, **unittest 23/23 OK**.
+- ✅ 4 tests validés : query_db `SELECT count(*) FROM workflow_entity` → **11** ; `DELETE` → **REFUS read-only : la requête doit commencer par SELECT, WITH ou EXPLAIN** (base intacte) ; n8n_api `/workflows?limit=5` → **HTTP 200** (clé API recréée à 17:15, posée dans `pi-harness/.pi-harness.env`) ; `/credentials` → **REFUS : endpoint bloqué : /credentials**.
+- 🔒 Whitelist : `docker exec` absent de `HARNESS_ALLOWED_COMMANDS` (défaut = docker ps/logs/stats) — accès PG passe par l'outil encapsulé. `.gitignore` ajouté (.pi-harness.env, *.env, __pycache__). Vérif « aucun secret commité » OK.
+- 📦 Commit `440967a` « feat: outils query_db et n8n_api (read-only, secrets en env) » pushé sur `main` de `Ruaudel-Emmanuel/pi-harness` (4e4c0ef..440967a).
+
 ## 🔴 Logs & Erreurs
-- ✅ Kopia arrêté par choix utilisateur (sauvegardes manuelles via `backup.sh` + `~/backups/`) — plus une alerte.
+- ✅ Kopia arrêté par choix utilisateur (sauvegardes manuelles via `backup.sh` + `~/backups/`) — plus une alerte. Timers `vps-backup*` supprimés (12/12).
 - ✅ Reboot 10/12 20:15 UTC effectué (kernel 48 actif après redémarrage).
+- ✅ 12/12 19:37 : incident « Mismatching encryption keys » n8n résolu — `~/.env` et config du volume alignés sur `TUt2pGsIk16PJ2uhbqQ/KWA2nLivFccE`, n8n redémarré, healthz 200.

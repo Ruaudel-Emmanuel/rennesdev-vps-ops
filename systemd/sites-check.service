@@ -1,0 +1,6 @@
+[Unit]
+Description=Contrôle mensuel des 4 sites rennesdev.fr (sites_check.py)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/ubuntu/projects/rennesdev-vps-ops/scripts/sites_check.py

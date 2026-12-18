@@ -1,0 +1,10 @@
+[Unit]
+Description=Gardien — rotation galerie photo le 1er de chaque mois
+
+[Timer]
+OnCalendar=*-*-01 09:00 Europe/Paris
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

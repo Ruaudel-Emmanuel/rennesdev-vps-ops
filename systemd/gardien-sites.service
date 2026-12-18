@@ -1,0 +1,8 @@
+[Unit]
+Description=Gardien rennesdev — check mensuel fond & forme des 4 sites
+
+[Service]
+Type=oneshot
+User=ubuntu
+EnvironmentFile=-/home/ubuntu/.gardien.env
+ExecStart=/usr/bin/python3 /home/ubuntu/automation/scripts/sites_check.py

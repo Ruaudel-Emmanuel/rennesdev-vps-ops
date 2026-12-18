@@ -1,0 +1,10 @@
+[Unit]
+Description=Contrôle mensuel des sites rennesdev.fr (1er du mois 09:20 Europe/Paris)
+
+[Timer]
+OnCalendar=*-*-01 09:20:00 Europe/Paris
+Persistent=true
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target

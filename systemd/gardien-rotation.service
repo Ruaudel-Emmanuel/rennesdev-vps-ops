@@ -1,0 +1,7 @@
+[Unit]
+Description=Gardien rennesdev — rotation mensuelle galerie photo.rennesdev.fr
+
+[Service]
+Type=oneshot
+User=ubuntu
+ExecStart=/usr/bin/python3 /home/ubuntu/automation/scripts/rotate_gallery.py

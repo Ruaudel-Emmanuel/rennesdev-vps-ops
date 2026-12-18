@@ -1,0 +1,10 @@
+[Unit]
+Description=Gardien — check des sites le 1er de chaque mois (après rotation)
+
+[Timer]
+OnCalendar=*-*-01 09:20 Europe/Paris
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target
