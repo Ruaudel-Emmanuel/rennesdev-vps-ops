@@ -1,0 +1,714 @@
+{
+  "date": "2026-12-20 17:39:21 +0000",
+  "dry_run": false,
+  "total": 31,
+  "errors_count": 12,
+  "results": [
+    {
+      "repo": "live-readme",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: existe déjà",
+        "label chore: existe déjà",
+        "branche chore/setup-github-workflow: existe déjà",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 déjà ouverte: https://github.com/Ruaudel-Emmanuel/live-readme/pull/1",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "vps-reinstall",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #10 ouverte: https://github.com/Ruaudel-Emmanuel/vps-reinstall/pull/10",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "VPS-Rennesdev.fr",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #3 ouverte: https://github.com/Ruaudel-Emmanuel/VPS-Rennesdev.fr/pull/3",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "rennesdev",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #3 ouverte: https://github.com/Ruaudel-Emmanuel/rennesdev/pull/3",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "pi-harness",
+      "actions": [
+        "stack détectée: python",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "fichier .github/workflows/ci.yml: OK",
+        "PR #6 ouverte: https://github.com/Ruaudel-Emmanuel/pi-harness/pull/6",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "python"
+    },
+    {
+      "repo": "rennesdev-vps-ops",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #46 ouverte: https://github.com/Ruaudel-Emmanuel/rennesdev-vps-ops/pull/46",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "nightly-orders",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/nightly-orders/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "site-api",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/site-api/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "photo.rennesdev.fr",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/photo.rennesdev.fr/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "radio-rennesdev",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #2 ouverte: https://github.com/Ruaudel-Emmanuel/radio-rennesdev/pull/2",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "ui-rennesdev",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/ui-rennesdev/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "veille-ia",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/veille-ia/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "photo-galerie-statique",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/photo-galerie-statique/pull/1",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "vps-state",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/vps-state/pull/1",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "actions-audit",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/actions-audit/pull/1",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "install-vps",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/install-vps/pull/1",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "Nav.rennesdev",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #2 ouverte: https://github.com/Ruaudel-Emmanuel/Nav.rennesdev/pull/2",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "telegram-to-agent",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/telegram-to-agent/pull/1",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "Audio-Transcriber",
+      "actions": [
+        "stack détectée: python",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "fichier .github/workflows/ci.yml: OK",
+        "PR #3 ouverte: https://github.com/Ruaudel-Emmanuel/Audio-Transcriber/pull/3",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "python"
+    },
+    {
+      "repo": "API_VPS",
+      "actions": [
+        "stack détectée: python",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "fichier .github/workflows/ci.yml: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/API_VPS/pull/1",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "python"
+    },
+    {
+      "repo": "livres-rennesdev",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/livres-rennesdev/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "projets-livres",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/projets-livres/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "stale-bot",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #2 ouverte: https://github.com/Ruaudel-Emmanuel/stale-bot/pull/2",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "Lecteur-PDF",
+      "actions": [
+        "stack détectée: node",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "fichier .github/workflows/ci.yml: OK",
+        "PR #11 ouverte: https://github.com/Ruaudel-Emmanuel/Lecteur-PDF/pull/11",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "node"
+    },
+    {
+      "repo": "Fiscale-vps",
+      "actions": [
+        "stack détectée: python",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "fichier .github/workflows/ci.yml: OK",
+        "PR #9 ouverte: https://github.com/Ruaudel-Emmanuel/Fiscale-vps/pull/9",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "python"
+    },
+    {
+      "repo": "secret-scan",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #2 ouverte: https://github.com/Ruaudel-Emmanuel/secret-scan/pull/2",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "GitHub-Auditor",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #3 ouverte: https://github.com/Ruaudel-Emmanuel/GitHub-Auditor/pull/3",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "Ruaudel-Emmanuel",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/Ruaudel-Emmanuel/pull/1",
+        "protection: ACTIVÉE"
+      ],
+      "errors": [],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "Agent-Github",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #2 ouverte: https://github.com/Ruaudel-Emmanuel/Agent-Github/pull/2",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "github-actions-cleanup",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/github-actions-cleanup/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    },
+    {
+      "repo": "link-checker",
+      "actions": [
+        "stack détectée: minimal",
+        "label bug: existe déjà",
+        "label enhancement: existe déjà",
+        "label documentation: existe déjà",
+        "label refactor: créé",
+        "label chore: créé",
+        "branche chore/setup-github-workflow: créée",
+        "pas de CI (stack minimal)",
+        "fichier .github/ISSUE_TEMPLATE/bug_report.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/feature_request.md: OK",
+        "fichier .github/ISSUE_TEMPLATE/config.yml: OK",
+        "fichier .github/pull_request_template.md: OK",
+        "PR #1 ouverte: https://github.com/Ruaudel-Emmanuel/link-checker/pull/1",
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "errors": [
+        "protection: échec 403 {'message': 'Upgrade to GitHub Pro or make this repository public to enable this feature.', 'documentation_url': 'https://docs.github.com/rest/branches/branch-protection#update-branch-protection', 'st"
+      ],
+      "default_branch": "main",
+      "stack": "minimal"
+    }
+  ]
+}
